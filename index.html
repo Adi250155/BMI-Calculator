@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BMI Calculator</title>
+</head>
+
+<body style="font-family: Arial, sans-serif; background-color: #f2f2f2; display: flex; justify-content: center; align-items: center; height: 100vh;">
+
+    <div style="background-color: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px gray; width: 300px; text-align: center;">
+
+        <h2>BMI Calculator</h2>
+
+        <form onsubmit="calculateBMI(event)">
+
+            <label>Height (cm)</label><br><br>
+
+            <input
+                type="number"
+                id="height"
+                placeholder="Enter height"
+                required
+                style="width: 90%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;"
+            >
+
+            <br><br>
+
+            <label>Weight (kg)</label><br><br>
+
+            <input
+                type="number"
+                id="weight"
+                placeholder="Enter weight"
+                required
+                style="width: 90%; padding: 10px; border: 1px solid #ccc; border-radius: 5px;"
+            >
+
+            <br><br>
+
+            <button
+                type="submit"
+                style="padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer;"
+            >
+                Calculate BMI
+            </button>
+
+        </form>
+
+        <h3 id="result"></h3>
+
+    </div>
+
+   
+
+</body>
+<script src="script.js"></script>
+</html>
